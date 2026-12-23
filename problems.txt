@@ -1,0 +1,47 @@
+Level	Topics	                        Target problems
+1	    Variables, loops, conditions	       15
+2	    Arrays	                               25
+3	    Strings	                               20
+4	    Objects and functions	               15
+5	    Recursion	                           10
+6	    Searching and sorting	               15
+7	    Stack, queue, linked list	           15
+8	    Hash maps and trees	                   15
+9	    Advanced problem solving	           20
+
+# My JavaScript Problem-Solving Progress
+
+## Basics
+- [ ] Problem 001 - Find Largest Number
+- [ ] Problem 002 - Find Smallest Number
+- [ ] Problem 003 - Reverse a Number
+- [ ] Problem 004 - Check Even or Odd
+- [ ] Problem 005 - Check Palindrome
+
+## Arrays
+- [ ] Problem 006 - Find Duplicate Elements
+- [ ] Problem 007 - Remove Duplicates
+- [ ] Problem 008 - Find Second Largest
+- [ ] Problem 009 - Rotate Array
+- [ ] Problem 010 - Find Missing Number
+
+## Strings
+- [ ] Problem 011 - Reverse a String
+- [ ] Problem 012 - Count Vowels
+- [ ] Problem 013 - Check Anagram
+- [ ] Problem 014 - Find First Non-Repeating Character
+- [ ] Problem 015 - Character Frequency
+
+## Advanced
+- [ ] Recursion
+- [ ] Searching
+- [ ] Sorting
+- [ ] Stack
+- [ ] Queue
+- [ ] Linked List
+- [ ] Trees
+- [ ] Dynamic Programming
+
+
+
+
