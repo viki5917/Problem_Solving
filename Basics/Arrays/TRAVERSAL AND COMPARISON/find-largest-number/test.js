@@ -1,5 +1,5 @@
 const findLargest = require("./solution");
-const benchmark = require("../../performance");
+const benchmark = require("../../../../performance");
 
 const testCases = [
     {
