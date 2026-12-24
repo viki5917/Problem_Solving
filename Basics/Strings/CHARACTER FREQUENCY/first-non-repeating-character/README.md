@@ -34,4 +34,4 @@ Output: "p"
 
 ## Mistakes / Learnings
 
-learned how to reverse an array using loop and learned a new (i + k) % n formula method to toate and array
+learned how to count string charcteers
