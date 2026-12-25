@@ -23,7 +23,7 @@ const testCases = [
     },
     {
         str1: "anagram",
-        str2: "nagaram",
+        str2: "Nagaram",
         expected: true
     },
     {
@@ -35,6 +35,11 @@ const testCases = [
         str1: "rat",
         str2: "tars",
         expected: false
+    },
+    {
+        str1: "debit card",
+        str2: "bad credit",
+        expected: true
     },
 
 ];
