@@ -1,7 +1,6 @@
 # Problem_Solving
 
 Practicing technical problems using javascript
-
 ## 🧭 Problem Navigation
 
 ### Basics
@@ -29,7 +28,7 @@ Practicing technical problems using javascript
 #### Strings
 
 - **CHARACTER FREQUENCY**
-  - **check-anagram-string** — [Folder](./Basics/Strings/CHARACTER%20FREQUENCY/check-anagram-string) | [Solution](./Basics/Strings/CHARACTER%20FREQUENCY/check-anagram-string/solution.js) | [Tests](./Basics/Strings/CHARACTER%20FREQUENCY/check-anagram-string/test.js) | [Notes](./Basics/Strings/CHARACTER%20FREQUENCY/check-anagram-string/README.md)
+  - **check-anagram-strings** — [Folder](./Basics/Strings/CHARACTER%20FREQUENCY/check-anagram-strings) | [Solution](./Basics/Strings/CHARACTER%20FREQUENCY/check-anagram-strings/solution.js) | [Tests](./Basics/Strings/CHARACTER%20FREQUENCY/check-anagram-strings/test.js) | [Notes](./Basics/Strings/CHARACTER%20FREQUENCY/check-anagram-strings/README.md)
   - **first-non-repeating-character** — [Folder](./Basics/Strings/CHARACTER%20FREQUENCY/first-non-repeating-character) | [Solution](./Basics/Strings/CHARACTER%20FREQUENCY/first-non-repeating-character/solution.js) | [Tests](./Basics/Strings/CHARACTER%20FREQUENCY/first-non-repeating-character/test.js) | [Notes](./Basics/Strings/CHARACTER%20FREQUENCY/first-non-repeating-character/README.md)
   - **most-frequent-character** — [Folder](./Basics/Strings/CHARACTER%20FREQUENCY/most-frequent-character) | [Solution](./Basics/Strings/CHARACTER%20FREQUENCY/most-frequent-character/solution.js) | [Tests](./Basics/Strings/CHARACTER%20FREQUENCY/most-frequent-character/test.js) | [Notes](./Basics/Strings/CHARACTER%20FREQUENCY/most-frequent-character/README.md)
 
@@ -44,38 +43,41 @@ Practicing technical problems using javascript
   - **reverse-words** — [Folder](./Basics/Strings/STRING%20MANUPULATION/reverse-words) | [Solution](./Basics/Strings/STRING%20MANUPULATION/reverse-words/solution.js) | [Tests](./Basics/Strings/STRING%20MANUPULATION/reverse-words/test.js) | [Notes](./Basics/Strings/STRING%20MANUPULATION/reverse-words/README.md)
   - **shortest-word** — [Folder](./Basics/Strings/STRING%20MANUPULATION/shortest-word) | [Solution](./Basics/Strings/STRING%20MANUPULATION/shortest-word/solution.js) | [Tests](./Basics/Strings/STRING%20MANUPULATION/shortest-word/test.js) | [Notes](./Basics/Strings/STRING%20MANUPULATION/shortest-word/README.md)
 
+### Scripts
+
 ## Folder Structure
 
 ```text
-Basics/
-├── Arrays/
-│   ├── ARRAY OPERATIONS/
-│   │   ├── find-missing-number
-│   │   └── intersection-of-two-arrays
-│   ├── DUPLICATES AND FREQUENCY/
-│   │   ├── find-duplicate-elements
-│   │   ├── frequency-of-each-element
-│   │   └── remove-duplicate-elements
-│   ├── REARRANGEMENT AND ROTATION/
-│   │   ├── move-zeros-to-the-end
-│   │   └── rotate-array-to-the-right
-│   └── TRAVERSAL AND COMPARISON/
-│       ├── find-largest-number
-│       ├── find-second-largest-number
-│       └── find-smallest-number
-└── Strings/
-    ├── CHARACTER FREQUENCY/
-    │   ├── check-anagram-string
-    │   ├── first-non-repeating-character
-    │   └── most-frequent-character
-    └── STRING MANIPULATION/
-        ├── check-palindrome
-        ├── count-vowels-consonants
-        ├── count-words
-        ├── first-non-repeating-word
-        ├── first-repeating-character
-        ├── longest-word
-        ├── reverse-string
-        ├── reverse-words
-        └── shortest-word
+├── Basics/
+│   ├── Arrays
+│   │   ├── ARRAY OPERATIONS
+│   │   │   ├── find-missing-number
+│   │   │   └── intersection-of-two-arrays
+│   │   ├── DUPLICATES AND FREQUENCY
+│   │   │   ├── find-duplicate-elements
+│   │   │   ├── frequency-of-each-element
+│   │   │   └── remove-duplicate-elements
+│   │   ├── REARRANGEMENT AND ROTATION
+│   │   │   ├── move-zeros-to-the-end
+│   │   │   └── rotate-array-to-the-right
+│   │   └── TRAVERSAL AND COMPARISON
+│   │       ├── find-largest-number
+│   │       ├── find-second-largest-number
+│   │       └── find-smallest-number
+│   └── Strings
+│       ├── CHARACTER FREQUENCY
+│       │   ├── check-anagram-strings
+│       │   ├── first-non-repeating-character
+│       │   └── most-frequent-character
+│       └── STRING MANUPULATION
+│           ├── check-palindrome
+│           ├── count-vowels-consonants
+│           ├── count-words
+│           ├── first-non-repeating-word
+│           ├── first-repeating-character
+│           ├── longest-word
+│           ├── reverse-string
+│           ├── reverse-words
+│           └── shortest-word
+└── Scripts/
 ```

@@ -2,5 +2,8 @@
   "name": "javascript-problem-solving",
   "version": "1.0.0",
   "description": "JavaScript coding practice",
-  "main": "index.js"
+  "main": "index.js",
+  "scripts": {
+    "readme": "node scripts/update-readme.mjs"
+  }
 }
