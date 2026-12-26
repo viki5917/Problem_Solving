@@ -32,6 +32,9 @@ Practicing technical problems using javascript
   - **first-non-repeating-character** — [Folder](./Basics/Strings/CHARACTER%20FREQUENCY/first-non-repeating-character) | [Solution](./Basics/Strings/CHARACTER%20FREQUENCY/first-non-repeating-character/solution.js) | [Tests](./Basics/Strings/CHARACTER%20FREQUENCY/first-non-repeating-character/test.js) | [Notes](./Basics/Strings/CHARACTER%20FREQUENCY/first-non-repeating-character/README.md)
   - **most-frequent-character** — [Folder](./Basics/Strings/CHARACTER%20FREQUENCY/most-frequent-character) | [Solution](./Basics/Strings/CHARACTER%20FREQUENCY/most-frequent-character/solution.js) | [Tests](./Basics/Strings/CHARACTER%20FREQUENCY/most-frequent-character/test.js) | [Notes](./Basics/Strings/CHARACTER%20FREQUENCY/most-frequent-character/README.md)
 
+- **SLIDING WINDOW**
+  - **longest-substring-without-repeating-characters** — [Folder](./Basics/Strings/SLIDING%20WINDOW/longest-substring-without-repeating-characters) | [Solution](./Basics/Strings/SLIDING%20WINDOW/longest-substring-without-repeating-characters/solution.js) | [Tests](./Basics/Strings/SLIDING%20WINDOW/longest-substring-without-repeating-characters/test.js) | [Notes](./Basics/Strings/SLIDING%20WINDOW/longest-substring-without-repeating-characters/README.md)
+
 - **STRING MANUPULATION**
   - **check-palindrome** — [Folder](./Basics/Strings/STRING%20MANUPULATION/check-palindrome) | [Solution](./Basics/Strings/STRING%20MANUPULATION/check-palindrome/solution.js) | [Tests](./Basics/Strings/STRING%20MANUPULATION/check-palindrome/test.js) | [Notes](./Basics/Strings/STRING%20MANUPULATION/check-palindrome/README.md)
   - **count-vowels-consonants** — [Folder](./Basics/Strings/STRING%20MANUPULATION/count-vowels-consonants) | [Solution](./Basics/Strings/STRING%20MANUPULATION/count-vowels-consonants/solution.js) | [Tests](./Basics/Strings/STRING%20MANUPULATION/count-vowels-consonants/test.js) | [Notes](./Basics/Strings/STRING%20MANUPULATION/count-vowels-consonants/README.md)
@@ -69,6 +72,8 @@ Practicing technical problems using javascript
 │       │   ├── check-anagram-strings
 │       │   ├── first-non-repeating-character
 │       │   └── most-frequent-character
+│       ├── SLIDING WINDOW
+│       │   └── longest-substring-without-repeating-characters
 │       └── STRING MANUPULATION
 │           ├── check-palindrome
 │           ├── count-vowels-consonants
